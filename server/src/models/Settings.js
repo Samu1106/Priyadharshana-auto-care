@@ -1,0 +1,12 @@
+import mongoose from 'mongoose';
+
+const settingsSchema = new mongoose.Schema({
+  key: { type: String, required: true, unique: true, trim: true },
+  value: { type: mongoose.Schema.Types.Mixed, required: true },
+  description: { type: String },
+  updatedBy: { type: mongoose.Schema.Types.ObjectId, ref: 'User', default: null },
+  updatedAt: { type: Date, default: Date.now },
+});
+
+const Settings = mongoose.model('Settings', settingsSchema);
+export default Settings;

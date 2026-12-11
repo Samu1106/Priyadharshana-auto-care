@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Red car silhouette — clean minimal icon -->
+  <!-- Car body -->
+  <path d="M3 20 L7 11 Q8 9 10 9 L22 9 Q24 9 25 11 L29 20 L29 24 Q29 25 28 25 L4 25 Q3 25 3 24 Z" fill="#DC2626"/>
+  <!-- Windshield highlight -->
+  <path d="M10 9.5 L13.5 16 L18.5 16 L22 9.5 Z" fill="rgba(255,255,255,0.18)"/>
+  <!-- Left wheel -->
+  <circle cx="9" cy="25" r="4.5" fill="#1a1a1a"/>
+  <circle cx="9" cy="25" r="2.5" fill="#DC2626"/>
+  <circle cx="9" cy="25" r="1" fill="#1a1a1a"/>
+  <!-- Right wheel -->
+  <circle cx="23" cy="25" r="4.5" fill="#1a1a1a"/>
+  <circle cx="23" cy="25" r="2.5" fill="#DC2626"/>
+  <circle cx="23" cy="25" r="1" fill="#1a1a1a"/>
+  <!-- Headlight left -->
+  <rect x="3.5" y="19" width="3.5" height="2.5" rx="1" fill="rgba(255,255,255,0.85)"/>
+  <!-- Taillight right -->
+  <rect x="25" y="19" width="3.5" height="2.5" rx="1" fill="rgba(255,200,0,0.85)"/>
+</svg>
